@@ -51,36 +51,36 @@
  - Improves performance and stability under RapidWeaver 4.0 (but still works fine in 3.6)
 
 
-### [LockDown v1.72u](https://github.com/yourhead/lockdown/raw/v1.72/downloads/LockDown_1_72u.dmg) Oct 16, 2007
+### [LockDown v1.72u](https://github.com/yourhead/lockdown/raw/v1.72/downloads/Lockdown_1_72u.dmg) Oct 16, 2007
 
  - Lockdown is now compatible with certain big cats out of cupertino. At the same time it remains compatible with existing Big Cats. Please install this if you plan to upgrade to OSX 10.5 (Leopard)
 
 
-### [LockDown v1.71u](https://github.com/yourhead/lockdown/raw/v1.71/downloads/LockDown_1_71u.dmg) May 11, 2007
+### [LockDown v1.71u](https://github.com/yourhead/lockdown/raw/v1.71/downloads/Lockdown_1_71u.dmg) May 11, 2007
 
  - Added "MD5/Crypt" option to localized versions of Lockdown (French & German)
  - Fixed a problem where sometimes escaped HTML would end up in the .htaccess file
  - Fixed an issue on some hosts where the username wasn't always showing up reliably.
 
 
-### [LockDown v1.68u](https://github.com/yourhead/lockdown/raw/v1.68/downloads/LockDown_1_68u.dmg) May 11, 2007
+### [LockDown v1.68u](https://github.com/yourhead/lockdown/raw/v1.68/downloads/Lockdown_1_68u.dmg) May 11, 2007
 
  - New Option: you can now select how to encrypt passwords, "MD5" or "CRYPT". This option because some (a very small number) of webservers don't recognize "MD5" style passwords. If you can't get Lockdown to recognize passwords changing to "CRYPT" might fix it for you. If Lockdown is working OK for you there is no particular reason to upgrade.
 
 
-### [LockDown v1.66u](https://github.com/yourhead/lockdown/raw/v1.66/downloads/LockDown_1_66u.dmg) Feb 26, 2007
+### [LockDown v1.66u](https://github.com/yourhead/lockdown/raw/v1.66/downloads/Lockdown_1_66u.dmg) Feb 26, 2007
 
  - Fixed the 'substringFromIndex' error introduced in 1.65u
 
 
-### [LockDown v1.65u](https://github.com/yourhead/lockdown/raw/v1.65/downloads/LockDown_1_65U.dmg) Feb 26, 2007
+### [LockDown v1.65u](https://github.com/yourhead/lockdown/raw/v1.65/downloads/Lockdown_1_65U.dmg) Feb 26, 2007
 
  - Email to godaddy should work again (godaddy was stopping it, I think calling it spam so I've reworded it-- it should work for now)
  - 401 errors (authorization) should not redirect (more or less) better.  It works a little strange since it will go to the redirect page but you won't see it themed properly (graphics & css won't look right)... This is the best I've been able to come up with.
  - French Localization improved (Thanks Laurent!)
 
 
-### [LockDown v1.64u](https://github.com/yourhead/lockdown/raw/v1.64/downloads/LockDown_1_64u.dmg) Nov 18, 2006
+### [LockDown v1.64u](https://github.com/yourhead/lockdown/raw/v1.64/downloads/Lockdown_1_64u.dmg) Nov 18, 2006
 
  - Added the much-requested per-user login feature
  - Lockdown will now mark a page as 'modified' if you add users
