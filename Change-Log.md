@@ -38,7 +38,7 @@
  - Updated Lockdown to use the more modern 'page inspector' for it's settings.
 
 
-### [LockDown v1.80]() Sep 17 2008
+### [LockDown v1.80](https://github.com/yourhead/lockdown/raw/v1.80/downloads/LockDown_1.80.dmg) Sep 17 2008
 
  - Sparkle Support in RapidWeaver 4.x
  - Improved the icon -- Previously it looked horrible during save/recall
