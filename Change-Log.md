@@ -45,7 +45,7 @@
  - New Feature: If you import usernames & passwords there is an optional 3rd & 4th field. The third column is the expire date and the fourth column is the redirect URL.
 
 
-### [LockDown v1.76u](https://github.com/yourhead/lockdown/blob/v1.76/downloads/Lockdown_1_76u.dmg) May 26 2008
+### [LockDown v1.76u](https://github.com/yourhead/lockdown/raw/v1.76/downloads/Lockdown_1_76u.dmg) May 26 2008
 
  - Fixed problems with German Localization over 1.75
  - Improves performance and stability under RapidWeaver 4.0 (but still works fine in 3.6)
