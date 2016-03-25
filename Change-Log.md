@@ -8,7 +8,7 @@
 Requires OSX 10.7 or greater
 
 
-### [Pluskit 2.31
+### [Pluskit 2.31]()
 
  - Should improve @import in some situations (especially with RapidAlbum)
 
